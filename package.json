@@ -1,0 +1,30 @@
+{
+  "name": "mcp-nextjs-pages",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yazaki/mcp-nextjs-pages.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yazaki/mcp-nextjs-pages/issues"
+  },
+  "homepage": "https://github.com/yazaki/mcp-nextjs-pages#readme",
+  "description": "",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
